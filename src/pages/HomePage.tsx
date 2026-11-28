@@ -750,24 +750,24 @@ export const HomePage: React.FC = () => {
 
                 <div className="pt-2 border-t border-white/10">
                   <span className="font-serif font-bold text-sm text-[#f5a894] block">
-                    P.R. Rangaswami &amp; Bah Kyrshan Dhar
+                    P.R. Rangaswami, Founder
                   </span>
                   <span className="text-[11px] text-[#c9d6cb]">
-                    Founding Farmers &amp; Village Soil Stewards
+                    Kovai Thottam &amp; The Village Organics
                   </span>
                 </div>
               </div>
 
-              {/* Photo of Farmer Tending Plants */}
-              <div className="relative aspect-16/9 lg:aspect-auto flex-1 overflow-hidden">
+              {/* Photo of Traditional Tamil Cultivation in 60 Years Section (Matching User Upload) */}
+              <div className="relative aspect-16/9 lg:aspect-auto flex-1 overflow-hidden min-h-[260px] group">
                 <img
-                  src="/images/tamil-cultivation/tn-polyhouse-organic-nursery.jpg"
-                  alt="Grower caring for organic seedlings in Tamil Nadu eco polyhouse nursery"
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  src="/images/tamil-cultivation/tn-60-years-paddy-cultivation.jpg"
+                  alt="Traditional Tamil Nadu paddy field transplantation with farmers in flooded fields"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
-                <span className="absolute bottom-3 left-4 text-[10px] text-white/90 font-mono tracking-wider uppercase bg-black/40 px-2.5 py-0.5 rounded backdrop-blur-xs">
-                  Therampalayam Eco Polyhouse Nursery
+                <span className="absolute bottom-3 left-4 text-[10px] text-white/95 font-mono tracking-wider uppercase bg-black/60 px-2.5 py-1 rounded backdrop-blur-xs border border-white/20">
+                  Cauvery &amp; Kongu Soil Stewardship &bull; 60 Years of Heritage
                 </span>
               </div>
             </div>
