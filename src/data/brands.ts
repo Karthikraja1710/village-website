@@ -112,5 +112,21 @@ export const VILLAGE_BRANDS: VillageBrand[] = [
     farmerCount: 22,
     heroImage: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=800&q=80',
   },
+  {
+    id: 'brand-kovai',
+    name: 'Kovai Thottam Rare Botanical Guild',
+    code: 'KTB',
+    logo: '🪴',
+    tagline: 'Living Rare Herbs, Pirandai Vines & Balcony Nurseries',
+    village: 'Therampalayam & Sirumugai',
+    district: 'Coimbatore',
+    state: 'Tamil Nadu',
+    specialty: 'Wild Pirandai, Mudakathan, Living Vallarai & Rooted Balcony Herb Kits',
+    leadGrower: 'P.R. Rangaswami & Village Herbalists',
+    established: '1964',
+    description: 'Reviving 40+ elusive village medicinal climbers and rare heritage plants, cultivated organically in red loam soil with fermented Jeevamrutha and spring water.',
+    farmerCount: 52,
+    heroImage: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=800&q=80',
+  },
 ];
 

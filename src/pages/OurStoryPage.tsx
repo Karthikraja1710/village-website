@@ -132,6 +132,127 @@ export const OurStoryPage: React.FC = () => {
         </div>
       </section>
 
+      {/* Village Cultivation Photo Chronicles: Medical Herbs Planting & Rare Flora */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="space-y-3 text-center max-w-3xl mx-auto">
+          <span className="text-xs font-semibold uppercase tracking-wider text-[#bf563b]">
+            Field-Level Visual Chronicles
+          </span>
+          <h2 className="font-serif font-bold text-3xl sm:text-4xl text-[#1c382b]">
+            Village Medical Herbs Planting &amp; Rare Botanical Stewardship
+          </h2>
+          <p className="text-xs sm:text-sm text-[#526f58]">
+            See the actual soils, hands, and rural nursery beds where traditional healing herbs and hard-to-find heirloom botanicals are propagated without synthetic chemicals.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
+            <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
+              <img
+                src="https://images.unsplash.com/photo-1592417817098-8f3d69109853?auto=format&fit=crop&w=800&q=80"
+                alt="Farmer hands sowing heirloom seeds in rich soil"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
+                Red Loam Sowing
+              </span>
+            </div>
+            <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 className="font-serif font-bold text-sm text-[#1c382b]">
+                  Sowing into Living Microbiome
+                </h4>
+                <p className="text-xs text-[#526f58] leading-relaxed mt-1">
+                  Enriched with fermented Jeevamrutha and virgin ant-hill earth to activate native earthworms before planting.
+                </p>
+              </div>
+              <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
+                Kovai Thottam Farmlands
+              </span>
+            </div>
+          </div>
+
+          <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
+            <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
+              <img
+                src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80"
+                alt="Grower hands planting delicate sacred tulsi seedling"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
+                Herbal Nursery Bed
+              </span>
+            </div>
+            <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 className="font-serif font-bold text-sm text-[#1c382b]">
+                  Medicinal Herb Sapling Care
+                </h4>
+                <p className="text-xs text-[#526f58] leading-relaxed mt-1">
+                  Krishna Tulsi, Ashwagandha, and native Karunochhi saplings nurtured in biodegradable cow-dung cups.
+                </p>
+              </div>
+              <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
+                Kangra &amp; Pollachi Nurseries
+              </span>
+            </div>
+          </div>
+
+          <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
+            <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
+                alt="Wild green vine clambering along village granite stone wall"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
+                Wild Hedgerow Flora
+              </span>
+            </div>
+            <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 className="font-serif font-bold text-sm text-[#1c382b]">
+                  Ungettable Rare Climbers
+                </h4>
+                <p className="text-xs text-[#526f58] leading-relaxed mt-1">
+                  Wild Pirandai (Veldt Grape) and Mudakathan tendrils growing naturally on granite fences, free from chemical runoff.
+                </p>
+              </div>
+              <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
+                Therampalayam Village Hedges
+              </span>
+            </div>
+          </div>
+
+          <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
+            <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
+              <img
+                src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+                alt="Aromatic dried medicinal roots washed and cured"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
+                18-Month Aged Roots
+              </span>
+            </div>
+            <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 className="font-serif font-bold text-sm text-[#1c382b]">
+                  Subterranean Riverbank Roots
+                </h4>
+                <p className="text-xs text-[#526f58] leading-relaxed mt-1">
+                  Fragrant Vetiver (Khus) and wild Nannari taproots hand-dug from sandy trenches after nearly two years of maturity.
+                </p>
+              </div>
+              <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
+                Cauvery Silt Delta
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Sourcing Journey Steps */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="text-center max-w-2xl mx-auto space-y-2">

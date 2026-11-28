@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
+import { VillageCultivationShowcase } from '../components/VillageCultivationShowcase';
 import { SOURCING_STEPS, GROWER_SPOTLIGHTS } from '../data/growers';
 import { CATEGORIES } from '../data/products';
 import { 
@@ -778,6 +779,13 @@ export const HomePage: React.FC = () => {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* ========================================================= */}
+      {/* 5b. VILLAGE MEDICINAL HERBS PLANTING & UNGETTABLE PLANTS  */}
+      {/* ========================================================= */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <VillageCultivationShowcase />
       </section>
 
       {/* ========================================================= */}

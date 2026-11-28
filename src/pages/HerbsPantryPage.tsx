@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
+import { VillageCultivationShowcase } from '../components/VillageCultivationShowcase';
 import { Leaf, ShieldAlert, Sparkles, BookOpen, Coffee, Flame, Heart, Info, Clock, Check } from 'lucide-react';
 
 export const HerbsPantryPage: React.FC = () => {
@@ -134,6 +135,11 @@ export const HerbsPantryPage: React.FC = () => {
             </div>
           ))}
         </div>
+      </div>
+
+      {/* Village Cultivation Images & Ungettable Rare Plants Showcase */}
+      <div className="pt-6 border-t border-[#e4dcce]">
+        <VillageCultivationShowcase />
       </div>
 
       {/* Herb & Pantry Products Catalog */}
