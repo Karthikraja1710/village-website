@@ -167,8 +167,8 @@ export const HomePage: React.FC = () => {
                   </h1>
 
                   <p className="text-xs sm:text-sm text-[#c9d6cb] leading-relaxed max-w-lg">
-                    Authentic village superfoods have stayed hidden in rural hamlets for generations. 
-                    <strong className="text-white"> Root &amp; River builds the direct bridge:</strong> single-origin Lakadong turmeric, wooden-churned cold-pressed oils, wild forest honey, and fragrant unpolished grains, dispatched straight from farm collection sheds to conscious city kitchens and global homes.
+                    Authentic Tamil Nadu village superfoods have stayed hidden in rural hamlets for generations. 
+                    <strong className="text-white"> Root &amp; River builds the direct bridge:</strong> GI-certified Erode golden turmeric, Pollachi Vaagai wood-pressed oils, Sathyamangalam wild honey, Karuppu Kavuni royal black rice, and rare living mooligai herbs, dispatched straight from Tamil farm sheds to conscious city kitchens and global homes.
                   </p>
 
                   {/* CTA Buttons */}
@@ -235,7 +235,7 @@ export const HomePage: React.FC = () => {
                       <div className="relative rounded-2xl overflow-hidden aspect-4/5">
                         <img
                           src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80"
-                          alt="Pure Village Lakadong Turmeric"
+                          alt="Pure Village Erode Turmeric"
                           className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                         />
                         <div className="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-black/20" />
@@ -249,10 +249,10 @@ export const HomePage: React.FC = () => {
                         {/* Bottom product caption */}
                         <div className="absolute bottom-3 left-3 right-3 text-white space-y-1">
                           <span className="text-[10px] text-[#c9d6cb] uppercase font-bold tracking-wider block">
-                            West Jaintia Hills, Meghalaya
+                            Kodumudi, Erode, Tamil Nadu
                           </span>
                           <h4 className="font-serif font-bold text-sm leading-tight text-white">
-                            Single-Origin Lakadong Turmeric Powder
+                            Single-Origin Erode Manjal (GI Tagged Turmeric)
                           </h4>
                           <div className="flex items-center justify-between pt-1 border-t border-white/20">
                             <span className="font-serif font-bold text-base text-[#f5a894]">
@@ -603,7 +603,7 @@ export const HomePage: React.FC = () => {
                   Empowering Local Farmers
                 </h3>
                 <p className="text-xs text-[#526f58] leading-relaxed">
-                  We work closely with farmers around Kovai Thottam, Shangpung, and Wayanad, helping them transition to organic cultivation and form a Farm Producers Company for fair growth and shared prosperity.
+                  We work closely with farmers around Kovai Thottam, Pollachi, Erode, and Thanjavur Delta, helping them transition to organic cultivation and form a Farm Producers Company for fair growth and shared prosperity.
                 </p>
               </div>
             </div>
@@ -660,7 +660,7 @@ export const HomePage: React.FC = () => {
                   Farm-to-Home Transparency
                 </h3>
                 <p className="text-xs text-[#526f58] leading-relaxed">
-                  From our fields in Therampalayam, Coimbatore and Jaintia Hills to your kitchen, we ensure complete traceability and honesty — no middlemen, no hidden ingredients, just authentic food.
+                  From our fields in Therampalayam, Pollachi, and Thanjavur Cauvery Delta to your kitchen, we ensure complete traceability and honesty — no middlemen, no hidden ingredients, just authentic food.
                 </p>
               </div>
             </div>
@@ -698,7 +698,7 @@ export const HomePage: React.FC = () => {
                     <strong className="text-[#bf563b]">The Village Organics / Root &amp; River</strong> Growing wellness from the soil up — where technology meets tradition in every harvest.
                   </h3>
                   <p className="text-xs sm:text-sm text-[#526f58] leading-relaxed">
-                    Three generations of soil stewards preserving ancestral seed lines, bio-diverse intercropping, and zero-chemical natural farming across rural India.
+                    Three generations of soil stewards preserving ancestral Tamil seed lines, bio-diverse intercropping, and zero-chemical natural farming across rural Tamil Nadu.
                   </p>
                 </div>
               </div>
@@ -804,7 +804,7 @@ export const HomePage: React.FC = () => {
                 Wellness Rooted in Tradition
               </h3>
               <p className="text-xs text-[#c9d6cb] leading-relaxed">
-                Every purchase directly finances smallholder farm cooperatives across Meghalaya, Wayanad, Bastar, and Kangra.
+                Every purchase directly finances smallholder farm cooperatives across Kongu Nadu, Cauvery Delta, Nilgiris, and Southern Tamil Nadu.
               </p>
               <button
                 type="button"
@@ -859,11 +859,12 @@ export const HomePage: React.FC = () => {
                 Active Harvest Regions
               </span>
               <div className="flex flex-wrap gap-1.5 text-[11px] text-[#243028]">
-                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Shangpung, Meghalaya</span>
-                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Wayanad, Kerala</span>
-                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Bastar, Chhattisgarh</span>
-                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Kangra Valley, HP</span>
-                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Burdwan, West Bengal</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Pollachi, Tamil Nadu</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Erode &amp; Bhavani, Tamil Nadu</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Thanjavur Delta, Tamil Nadu</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Kolli Hills, Tamil Nadu</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Udangudi, Tamil Nadu</span>
+                <span className="bg-white px-2.5 py-1 rounded-md border border-[#c9d6cb]">Nilgiris Biosphere, Tamil Nadu</span>
               </div>
             </div>
           </div>
@@ -1040,7 +1041,7 @@ export const HomePage: React.FC = () => {
                   <tr>
                     <td className="py-3 font-semibold text-[#1c382b]">Turmeric Powder</td>
                     <td className="py-3 text-[#7a483a]">Diluted with starch, artificial dye, low curcumin (1.5-2%)</td>
-                    <td className="py-3 text-[#264a39] font-medium">Single-origin Lakadong rhizomes, pure stone-milled, ~7.2% curcumin</td>
+                    <td className="py-3 text-[#264a39] font-medium">Single-origin Erode GI rhizomes, pure stone-milled, ~6.8% curcumin</td>
                   </tr>
                   <tr>
                     <td className="py-3 font-semibold text-[#1c382b]">Cooking Oils</td>
@@ -1233,7 +1234,7 @@ export const HomePage: React.FC = () => {
                 <span className="text-[#bf563b] text-[10px] font-medium">Home Cook &amp; Baker</span>
               </div>
               <p className="text-[#526f58] leading-relaxed italic">
-                &ldquo;Store-bought turmeric in UK supermarkets is pale and bitter. This single-origin Lakadong turmeric completely changed our curries and morning golden milk. You can genuinely smell the mountain soil of Meghalaya.&rdquo;
+                &ldquo;Store-bought turmeric in UK supermarkets is pale and bitter. This single-origin Erode GI turmeric completely changed our curries and morning golden milk. You can genuinely smell the authentic soil of Tamil Nadu.&rdquo;
               </p>
               <div className="pt-2 border-t border-[#e4dcce] font-semibold text-[#1c382b] text-[11px]">
                 Alistair &amp; Sunita Campbell &bull; Islington, London
@@ -1248,7 +1249,7 @@ export const HomePage: React.FC = () => {
                 <span className="text-[#bf563b] text-[10px] font-medium">Farm-to-Table Enthusiast</span>
               </div>
               <p className="text-[#526f58] leading-relaxed italic">
-                &ldquo;The Tellicherry Extra Bold peppercorns cracked with a citrusy floral heat I had never experienced from commodity spice jars. Root &amp; River is doing for Indian village crops what single-origin beans did for coffee.&rdquo;
+                &ldquo;The Kolli Hills bold mountain peppercorns cracked with a citrusy floral heat I had never experienced from commodity spice jars. Root &amp; River is doing for Tamil village crops what single-origin beans did for coffee.&rdquo;
               </p>
               <div className="pt-2 border-t border-[#e4dcce] font-semibold text-[#1c382b] text-[11px]">
                 David Ross &bull; Hayes Valley, San Francisco
@@ -1316,7 +1317,7 @@ export const HomePage: React.FC = () => {
           Receive the Seasonal Harvest Dispatch
         </h2>
         <p className="text-xs text-[#526f58] max-w-md mx-auto">
-          Get notified when fresh Lakadong turmeric is milled, wild forest honey is harvested, or heirloom fragrant rice is aged and ready for dispatch.
+          Get notified when fresh Erode turmeric is milled, Sathyamangalam wild honey is harvested, or Karuppu Kavuni royal rice is aged and ready for dispatch.
         </p>
 
         <form onSubmit={handleNewsletterSubmit} className="max-w-md mx-auto flex gap-2 pt-2">

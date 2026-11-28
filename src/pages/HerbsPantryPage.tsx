@@ -13,15 +13,15 @@ export const HerbsPantryPage: React.FC = () => {
 
   const traditionalRituals = [
     {
-      title: 'Grandmother’s Golden Turmeric Milk',
-      herb: 'Lakadong Turmeric + Malabar Black Pepper',
+      title: 'Grandmother’s Golden Turmeric Milk (மஞ்சள் பால்)',
+      herb: 'Erode GI Turmeric + Kolli Hills Black Pepper',
       prepTime: '5 minutes',
-      description: 'A comforting evening ritual steeped in village homes across the seasons.',
+      description: 'A comforting Tamil evening ritual steeped in village homes across the seasons.',
       steps: [
-        'Warm 1 cup of fresh milk (or almond milk) in a small brass or steel pot over gentle heat.',
-        'Whisk in 1/2 teaspoon of Single-Origin Lakadong Turmeric Powder.',
-        'Crucial step: Add a generous pinch of freshly crushed Tellicherry Black Pepper (piperine supports curcumin absorption).',
-        'Add 1 teaspoon of raw honey or shaved Kolhapuri gur once removed from direct heat.',
+        'Warm 1 cup of fresh A2 cow milk (or almond milk) in a small brass or steel pot over gentle heat.',
+        'Whisk in 1/2 teaspoon of Single-Origin Erode GI Turmeric Powder.',
+        'Crucial step: Add a generous pinch of freshly crushed Kolli Hills Black Pepper (piperine supports curcumin absorption).',
+        'Add 1 teaspoon of raw Sathyamangalam wild honey or shaved Udangudi Karupatti (palm jaggery) once removed from direct heat.',
       ],
       disclaimer: 'Traditional comforting beverage. Not intended to treat, cure, or diagnose any medical illness.',
     },
@@ -39,12 +39,12 @@ export const HerbsPantryPage: React.FC = () => {
       disclaimer: 'Caffeine-free botanical infusion for general well-being. Not medical advice.',
     },
     {
-      title: 'Traditional Wood-Pressed Chekku Tempering (Tadka)',
-      herb: 'Wood-Pressed Coconut Oil + Kachi Ghani Mustard Oil',
+      title: 'Traditional Wood-Pressed Chekku Tempering (தாளிப்பு)',
+      herb: 'Pollachi Vaagai Coconut Oil + Mara Chekku Nallennai',
       prepTime: '3 minutes',
-      description: 'How cold-pressed village oils unlock the phytonutrients of whole spices.',
+      description: 'How cold-pressed Tamil village oils unlock the phytonutrients of whole spices.',
       steps: [
-        'Gently warm 1 tablespoon of cold-pressed oil in a heavy-bottomed iron tadka pan over low flame.',
+        'Gently warm 1 tablespoon of Pollachi Vaagai cold-pressed coconut or gingelly oil in a heavy-bottomed iron tadka pan over low flame.',
         'Observe the fresh nutty aroma as the oil reaches warm cooking temperature (do not burn).',
         'Add mustard seeds, cumin, and fresh curry leaves; allow seeds to splutter gently.',
         'Pour immediately over steaming lentils, rasam, or poriyal for authentic village fragrance.',

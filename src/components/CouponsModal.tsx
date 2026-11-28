@@ -34,7 +34,7 @@ export const CouponsModal: React.FC = () => {
       code: 'EARTHWISE20',
       title: 'Heirloom Heritage Harvest',
       discount: '15% OFF',
-      description: 'Applicable across single-origin Lakadong turmeric, wild honey & cold-pressed oils.',
+      description: 'Applicable across single-origin Erode turmeric, Nilgiri forest honey & Pollachi Mara Chekku oils.',
       minSpend: 'Orders above ₹1,299',
       expiry: 'Limited seasonal batch',
       badge: 'Heritage Value',

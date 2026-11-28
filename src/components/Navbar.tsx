@@ -126,7 +126,7 @@ export const Navbar: React.FC = () => {
             <div className="animate-marquee whitespace-nowrap flex items-center gap-8 text-[#eef3ef]">
               <span className="flex items-center gap-1.5">
                 <Leaf className="w-3.5 h-3.5 text-[#8aa18e]" />
-                <strong>100% Traditional Village Harvest</strong> &bull; Sourced directly from rural growers
+                <strong>100% Authentic Tamil Nadu Village Harvest</strong> &bull; Directly from Kongu, Cauvery Delta, Kolli &amp; Nilgiri growers
               </span>
               <span className="text-[#8aa18e]">&bull;</span>
               <span className="flex items-center gap-1.5">
@@ -147,7 +147,7 @@ export const Navbar: React.FC = () => {
 
           <div className="md:hidden flex items-center gap-2 truncate">
             <Leaf className="w-3.5 h-3.5 text-[#8aa18e] shrink-0" />
-            <span className="truncate">Village Harvest &bull; Free city delivery over ₹499</span>
+            <span className="truncate">Tamil Nadu Village Harvest &bull; Free city delivery over ₹499</span>
           </div>
 
           {/* Right quick actions: Currency Switcher & Placeholder Settings */}

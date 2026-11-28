@@ -421,3 +421,4 @@ export const VillageCultivationShowcase: React.FC = () => {
     </section>
   );
 };
+

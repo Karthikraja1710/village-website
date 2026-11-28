@@ -346,7 +346,7 @@ export const VILLAGE_CULTIVATION_ITEMS: VillageCultivationItem[] = [
       'https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80',
     ],
-    villageLocation: 'Kangra Valley & Kovai Thottam Organic Herbal Nurseries',
+    villageLocation: 'Bhavani Riverbed & Kovai Thottam Organic Herbal Nurseries, Erode & Coimbatore, Tamil Nadu',
     soilType: 'Rich aerated compost, red soil, and aged cow-dung manure (1:1:1)',
     plantingSeason: 'Spring and monsoon onset (March - August)',
     rarityReason:
@@ -396,7 +396,7 @@ export const VILLAGE_CULTIVATION_ITEMS: VillageCultivationItem[] = [
       'https://images.unsplash.com/photo-1592417817098-8f3d69109853?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=800&q=80',
     ],
-    villageLocation: 'Neemuch & Western Tamil Nadu rainfed village belts',
+    villageLocation: 'Chettinad & Palani Foothills rainfed village belts, Dindigul & Sivaganga, Tamil Nadu',
     soilType: 'Well-drained sandy loam with pH 7.5 to 8.0',
     plantingSeason: 'Late monsoon sowing (August - September)',
     rarityReason:
@@ -528,3 +528,4 @@ export const VILLAGE_CULTIVATION_ITEMS: VillageCultivationItem[] = [
     isLiveSaplingAvailable: true,
   },
 ];
+

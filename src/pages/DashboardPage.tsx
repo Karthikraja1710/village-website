@@ -50,7 +50,7 @@ export const DashboardPage: React.FC = () => {
   const [newAddrPhone, setNewAddrPhone] = useState(userProfile.phone || '');
   const [newAddrLine, setNewAddrLine] = useState('');
   const [newAddrCity, setNewAddrCity] = useState('');
-  const [newAddrState, setNewAddrState] = useState('Maharashtra');
+  const [newAddrState, setNewAddrState] = useState('Tamil Nadu');
   const [newAddrPincode, setNewAddrPincode] = useState('');
   const [newAddrDefault, setNewAddrDefault] = useState(false);
 

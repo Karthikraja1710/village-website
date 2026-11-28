@@ -39,8 +39,8 @@ export const CheckoutPage: React.FC = () => {
     country: 'India',
     addressLine1: defaultAddress ? defaultAddress.addressLine : '',
     villageOrCity: defaultAddress ? defaultAddress.villageCity : '',
-    state: defaultAddress ? defaultAddress.state : 'Maharashtra',
-    pincode: defaultAddress ? defaultAddress.pincode : '411045',
+    state: defaultAddress ? defaultAddress.state : 'Tamil Nadu',
+    pincode: defaultAddress ? defaultAddress.pincode : '600028',
     deliveryNotes: 'Please call before arrival. Ring doorbell.',
   });
 

@@ -75,7 +75,7 @@ export const OurStoryPage: React.FC = () => {
                 Root &amp; River is the Direct Highway Between the Two
               </strong>
               <p className="text-xs text-[#c9d6cb]">
-                We establish local collection sheds in 18+ village clusters, package in recyclable eco-friendly containers, and deliver straight to city doorsteps across 28+ metros within 24 to 72 hours.
+                We establish local collection sheds across Tamil Nadu's traditional farming belts — from Kovai Thottam and Pollachi to the Cauvery Delta, Kolli Hills, and Udangudi — package in recyclable eco-friendly containers, and deliver straight to city doorsteps across metros and international diaspora within 24 to 72 hours.
               </p>
             </div>
             <button
@@ -194,7 +194,7 @@ export const OurStoryPage: React.FC = () => {
                 </p>
               </div>
               <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
-                Kangra &amp; Pollachi Nurseries
+                Bhavani &amp; Pollachi Nurseries
               </span>
             </div>
           </div>
