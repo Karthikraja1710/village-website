@@ -62,7 +62,7 @@ export const VILLAGE_BRANDS: VillageBrand[] = [
     established: '1968',
     description: 'Slow-churned in traditional heirloom Vaagai (Lebbeck) wood mortars at temperatures strictly below 38°C to retain all natural lauric acid, antioxidants, and native aroma.',
     farmerCount: 48,
-    heroImage: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/tamil-cultivation/tn-bullock-plowing-soil.jpg',
   },
   {
     id: 'brand-nilgiri',
@@ -94,7 +94,7 @@ export const VILLAGE_BRANDS: VillageBrand[] = [
     established: '1976',
     description: 'Preserving over 18 native Tamil Nadu paddy cultivars along the Cauvery river basin, naturally farmed using cattle manure and river silt, single-milled with bran nutrition intact.',
     farmerCount: 54,
-    heroImage: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/tamil-cultivation/tn-paddy-water-transplanting.jpg',
   },
   {
     id: 'brand-udangudi',
@@ -126,7 +126,7 @@ export const VILLAGE_BRANDS: VillageBrand[] = [
     established: '1964',
     description: 'Reviving 40+ elusive Tamil village medicinal climbers and heritage plants, cultivated organically in red loam soil with fermented Jeevamrutha and Western Ghats spring water.',
     farmerCount: 52,
-    heroImage: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/tamil-cultivation/tn-rare-mooligai-medicinal-plants.jpg',
   },
   {
     id: 'brand-madurai',

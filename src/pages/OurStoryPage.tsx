@@ -150,25 +150,25 @@ export const OurStoryPage: React.FC = () => {
           <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
             <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
               <img
-                src="https://images.unsplash.com/photo-1592417817098-8f3d69109853?auto=format&fit=crop&w=800&q=80"
-                alt="Farmer hands sowing heirloom seeds in rich soil"
+                src="/images/tamil-cultivation/tn-bullock-plowing-soil.jpg"
+                alt="Kangeyam bullocks plowing fertile red soil"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
-                Red Loam Sowing
+                Kongu Bullock Plowing
               </span>
             </div>
             <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
               <div>
                 <h4 className="font-serif font-bold text-sm text-[#1c382b]">
-                  Sowing into Living Microbiome
+                  Traditional Bullock Aeration
                 </h4>
                 <p className="text-xs text-[#526f58] leading-relaxed mt-1">
-                  Enriched with fermented Jeevamrutha and virgin ant-hill earth to activate native earthworms before planting.
+                  Kangeyam bullocks drawing wooden plows to protect native earthworms and soil microbiology before seasonal sowing.
                 </p>
               </div>
               <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
-                Kovai Thottam Farmlands
+                Kangeyam &amp; Pollachi
               </span>
             </div>
           </div>
@@ -176,25 +176,25 @@ export const OurStoryPage: React.FC = () => {
           <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
             <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
               <img
-                src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80"
-                alt="Grower hands planting delicate sacred tulsi seedling"
+                src="/images/tamil-cultivation/tn-paddy-water-transplanting.jpg"
+                alt="Cauvery delta farmers transplanting heritage rice"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
-                Herbal Nursery Bed
+                Delta Paddy Planting
               </span>
             </div>
             <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
               <div>
                 <h4 className="font-serif font-bold text-sm text-[#1c382b]">
-                  Medicinal Herb Sapling Care
+                  Cauvery Delta Nel Heritage
                 </h4>
                 <p className="text-xs text-[#526f58] leading-relaxed mt-1">
-                  Krishna Tulsi, Ashwagandha, and native Karunochhi saplings nurtured in biodegradable cow-dung cups.
+                  Karuppu Kavuni and Mappillai Samba seedlings transplanted by hand into water-flooded fertile alluvial river silt.
                 </p>
               </div>
               <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
-                Bhavani &amp; Pollachi Nurseries
+                Thiruvaiyaru &amp; Thanjavur
               </span>
             </div>
           </div>
@@ -202,25 +202,25 @@ export const OurStoryPage: React.FC = () => {
           <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
             <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
               <img
-                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
-                alt="Wild green vine clambering along village granite stone wall"
+                src="/images/tamil-cultivation/tn-rare-mooligai-medicinal-plants.jpg"
+                alt="Rare Tamil village medicinal plants and wild botanicals"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
-                Wild Hedgerow Flora
+                Wild Mooligai Herbarium
               </span>
             </div>
             <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
               <div>
                 <h4 className="font-serif font-bold text-sm text-[#1c382b]">
-                  Ungettable Rare Climbers
+                  Ungettable Rare Botanicals
                 </h4>
                 <p className="text-xs text-[#526f58] leading-relaxed mt-1">
-                  Wild Pirandai (Veldt Grape) and Mudakathan tendrils growing naturally on granite fences, free from chemical runoff.
+                  Wild Manathakkali berries, Puliyarai wood sorrel, Pirandai, and native medicinal tubers hand-foraged from village hedges.
                 </p>
               </div>
               <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
-                Therampalayam Village Hedges
+                Western Ghats Hedgerows
               </span>
             </div>
           </div>
@@ -228,25 +228,25 @@ export const OurStoryPage: React.FC = () => {
           <div className="rounded-2xl overflow-hidden bg-[#fffdfa] border border-[#e4dcce] shadow-sm flex flex-col group">
             <div className="relative aspect-4/3 overflow-hidden bg-[#eef3ef]">
               <img
-                src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
-                alt="Aromatic dried medicinal roots washed and cured"
+                src="/images/tamil-cultivation/tn-polyhouse-organic-nursery.jpg"
+                alt="High-tech organic polyhouse nursery nurturing living herbs"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span className="absolute bottom-2.5 left-2.5 bg-black/60 backdrop-blur-xs text-white text-[10px] px-2 py-0.5 rounded font-mono">
-                18-Month Aged Roots
+                Eco Polyhouse Nursery
               </span>
             </div>
             <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
               <div>
                 <h4 className="font-serif font-bold text-sm text-[#1c382b]">
-                  Subterranean Riverbank Roots
+                  Balcony Living Herb Nursery
                 </h4>
                 <p className="text-xs text-[#526f58] leading-relaxed mt-1">
-                  Fragrant Vetiver (Khus) and wild Nannari taproots hand-dug from sandy trenches after nearly two years of maturity.
+                  Arched eco-tunnel greenhouse rearing rooted Tulsi, Pirandai, and Karunochhi saplings in biodegradable coir cups for cities.
                 </p>
               </div>
               <span className="text-[10px] font-semibold text-[#bf563b] block pt-2 border-t border-[#f0ece3]">
-                Cauvery Silt Delta
+                Therampalayam Sanctuary
               </span>
             </div>
           </div>

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
 import { VillageCultivationShowcase } from '../components/VillageCultivationShowcase';
+import { TamilNaduCultivationGallery } from '../components/TamilNaduCultivationGallery';
 import { SOURCING_STEPS, GROWER_SPOTLIGHTS } from '../data/growers';
 import { CATEGORIES } from '../data/products';
 import { 
@@ -760,13 +761,13 @@ export const HomePage: React.FC = () => {
               {/* Photo of Farmer Tending Plants */}
               <div className="relative aspect-16/9 lg:aspect-auto flex-1 overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=800&q=80"
-                  alt="Grower caring for organic seedlings in greenhouse"
+                  src="/images/tamil-cultivation/tn-polyhouse-organic-nursery.jpg"
+                  alt="Grower caring for organic seedlings in Tamil Nadu eco polyhouse nursery"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
                 <span className="absolute bottom-3 left-4 text-[10px] text-white/90 font-mono tracking-wider uppercase bg-black/40 px-2.5 py-0.5 rounded backdrop-blur-xs">
-                  Therampalayam Nursery Grove
+                  Therampalayam Eco Polyhouse Nursery
                 </span>
               </div>
             </div>
@@ -786,6 +787,13 @@ export const HomePage: React.FC = () => {
       {/* ========================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <VillageCultivationShowcase />
+      </section>
+
+      {/* ========================================================= */}
+      {/* 5c. LIVING TAMIL NADU FARMLAND CHRONICLES (PHOTO GALLERY) */}
+      {/* ========================================================= */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <TamilNaduCultivationGallery />
       </section>
 
       {/* ========================================================= */}
@@ -933,6 +941,12 @@ export const HomePage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Banner 1: Empowering Farmers / Coupon code VILLAGE10 */}
           <div className="rounded-3xl p-8 sm:p-10 bg-radial from-[#bf563b] to-[#8f3621] text-white relative overflow-hidden flex flex-col justify-between space-y-6 shadow-xl">
+            {/* Background image overlay from user upload */}
+            <img 
+              src="/images/tamil-cultivation/tn-bullock-plowing-soil.jpg" 
+              alt="" 
+              className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30 pointer-events-none" 
+            />
             <div className="space-y-3 relative z-10">
               <span className="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-3 py-1 rounded-full inline-block backdrop-blur-xs">
                 Empowering Farmers, Enriching Lives
@@ -969,6 +983,12 @@ export const HomePage: React.FC = () => {
 
           {/* Banner 2: Rooted in Tradition, Grown with Care */}
           <div className="rounded-3xl p-8 sm:p-10 bg-radial from-[#244b37] to-[#14281f] text-white relative overflow-hidden flex flex-col justify-between space-y-6 shadow-xl border border-[#335d48]">
+            {/* Background image overlay from user upload */}
+            <img 
+              src="/images/tamil-cultivation/tn-paddy-water-transplanting.jpg" 
+              alt="" 
+              className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30 pointer-events-none" 
+            />
             <div className="space-y-3 relative z-10">
               <span className="text-[11px] font-bold uppercase tracking-wider bg-[#8aa18e]/20 text-[#c9d6cb] px-3 py-1 rounded-full inline-block border border-[#8aa18e]/30">
                 Ethical Sourcing Protocol

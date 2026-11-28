@@ -617,9 +617,11 @@ export const SAMPLE_PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 44,
     badge: 'Ancient Tamil Royal Grain',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+    image: '/images/tamil-cultivation/tn-golden-nel-kathir-paddy.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+      '/images/tamil-cultivation/tn-golden-nel-kathir-paddy.jpg',
+      '/images/tamil-cultivation/tn-paddy-water-transplanting.jpg',
+      '/images/tamil-cultivation/tn-women-paddy-planting.jpg',
     ],
     packSizes: [
       { size: '1kg Cotton Bag', price: 240, originalPrice: 290 },
@@ -676,9 +678,11 @@ export const SAMPLE_PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 29,
     badge: 'Ancient Warrior Grain',
-    image: 'https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=800&q=80',
+    image: '/images/tamil-cultivation/tn-women-paddy-planting.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=800&q=80',
+      '/images/tamil-cultivation/tn-women-paddy-planting.jpg',
+      '/images/tamil-cultivation/tn-golden-nel-kathir-paddy.jpg',
+      '/images/tamil-cultivation/tn-paddy-water-transplanting.jpg',
     ],
     packSizes: [
       { size: '1kg Cloth Bag', price: 195, originalPrice: 240 },
@@ -735,9 +739,10 @@ export const SAMPLE_PRODUCTS: Product[] = [
     rating: 4.7,
     reviewCount: 24,
     badge: 'Sangam Heritage Grain',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+    image: '/images/tamil-cultivation/tn-western-ghats-cornfield.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+      '/images/tamil-cultivation/tn-western-ghats-cornfield.jpg',
+      '/images/tamil-cultivation/tn-bullock-plowing-soil.jpg',
     ],
     packSizes: [
       { size: '500g Pouch', price: 150, originalPrice: 185 },
@@ -1032,9 +1037,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     badge: 'Rare Tamil Botanical',
     image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80',
     gallery: [
+      '/images/tamil-cultivation/tn-rare-mooligai-medicinal-plants.jpg',
+      '/images/tamil-cultivation/tn-red-soil-hoe-farming.jpg',
       'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1509783236416-c9ad59bae472?auto=format&fit=crop&w=800&q=80',
     ],
     packSizes: [
       { size: '250g Fresh Stems', price: 180, originalPrice: 220 },
@@ -1269,11 +1274,11 @@ export const SAMPLE_PRODUCTS: Product[] = [
     rating: 5.0,
     reviewCount: 56,
     badge: 'Shipped Alive in Coir Pots',
-    image: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80',
+    image: '/images/tamil-cultivation/tn-polyhouse-organic-nursery.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80',
+      '/images/tamil-cultivation/tn-polyhouse-organic-nursery.jpg',
+      '/images/tamil-cultivation/tn-rare-mooligai-medicinal-plants.jpg',
+      '/images/tamil-cultivation/tn-red-soil-hoe-farming.jpg',
     ],
     packSizes: [
       { size: 'Set of 4 Rooted Saplings + Bio-Compost', price: 650, originalPrice: 850 },
